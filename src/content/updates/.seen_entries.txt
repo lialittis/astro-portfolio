@@ -1336,13 +1336,22 @@ https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html
 https://thehackernews.com/2026/11/xen-hypervisor-flaws-let-one-malicious.html
 https://thehackernews.com/2026/11/your-soc-sees-alert-but-does-it-know.html
 https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
+https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
 https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
+https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html
 https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
 https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
 https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
 https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
+https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
 https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
 https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
+https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
 https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
 https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
 https://www.schneier.com/blog/archives/2025/08/baggage-tag-scam.html
@@ -1669,6 +1678,10 @@ https://www.schneier.com/blog/archives/2026/11/upcoming-speaking-engagements-62.
 https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html
 https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html
 https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html
+https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
+https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html
+https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
 https://www.securityweek.com/1-2-million-affected-by-university-of-hawaii-cancer-center-data-breach/
 https://www.securityweek.com/1-2-million-impacted-by-westjet-data-breach/
 https://www.securityweek.com/1-6-million-likely-impacted-by-ringcentral-data-breach/
@@ -1713,6 +1726,7 @@ https://www.securityweek.com/91-vulnerabilities-patched-in-spring-application-fr
 https://www.securityweek.com/abstract-raises-25-million-to-expand-composable-security-operations-platform/
 https://www.securityweek.com/academics-build-ai-powered-android-vulnerability-discovery-and-validation-tool/
 https://www.securityweek.com/access-system-flaws-enabled-hackers-to-unlock-doors-at-major-european-firms/
+https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
 https://www.securityweek.com/adobe-coldfusion-servers-targeted-in-coordinated-campaign/
 https://www.securityweek.com/adobe-commerce-bug-targeted-immediately-after-disclosure/
 https://www.securityweek.com/adobe-patches-123-vulnerabilities/
@@ -1765,6 +1779,7 @@ https://www.securityweek.com/androids-november-2026-updates-patch-over-200-vulne
 https://www.securityweek.com/androids-october-2026-updates-patch-25-vulnerabilities/
 https://www.securityweek.com/androids-september-2026-updates-patch-180-vulnerabilities/
 https://www.securityweek.com/anonymous-fenix-members-arrested-in-spain/
+https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
 https://www.securityweek.com/another-draftkings-hacker-sentenced-to-prison/
 https://www.securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems/
 https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/
@@ -2047,6 +2062,7 @@ https://www.securityweek.com/discord-says-70000-users-had-ids-exposed-in-recent-
 https://www.securityweek.com/discord-says-user-information-stolen-in-third-party-data-breach/
 https://www.securityweek.com/dknife-implant-used-by-chinese-threat-actor-for-adversary-in-the-middle-attacks/
 https://www.securityweek.com/doj-antitrust-review-clears-googles-32-billion-acquisition-of-wiz/
+https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
 https://www.securityweek.com/doxx-net-raises-38-million-to-prevent-ai-agent-on-the-internet-misadventures/
 https://www.securityweek.com/dozens-of-major-data-breaches-linked-to-single-threat-actor/
 https://www.securityweek.com/dozens-of-malicious-crypto-apps-land-in-apple-app-store/
@@ -2096,6 +2112,7 @@ https://www.securityweek.com/exploited-vulnerability-exposes-nginx-servers-to-ha
 https://www.securityweek.com/exposed-docker-apis-likely-exploited-to-build-botnet/
 https://www.securityweek.com/extortion-group-claims-it-hacked-astrazeneca/
 https://www.securityweek.com/extortion-group-claims-manchester-airports-group-data-breach/
+https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/
 https://www.securityweek.com/f5-big-ip-dos-flaw-upgraded-to-critical-rce-now-exploited-in-the-wild/
 https://www.securityweek.com/f5-patches-critical-high-severity-nginx-vulnerabilities/
 https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/
@@ -2131,6 +2148,7 @@ https://www.securityweek.com/fortinet-patches-critical-vulnerabilities-in-fortim
 https://www.securityweek.com/fortinet-rushes-emergency-fixes-for-exploited-zero-day/
 https://www.securityweek.com/fortinet-warns-of-new-attacks-exploiting-old-vulnerability/
 https://www.securityweek.com/fortra-patches-critical-vulnerabilities-in-boks/
+https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
 https://www.securityweek.com/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/
 https://www.securityweek.com/france-probes-foreign-interference-after-remote-control-malware-found-on-passenger-ferry/
 https://www.securityweek.com/free-onlyfans-lure-used-to-spread-cross-platform-crpx0-malware/
@@ -2150,6 +2168,7 @@ https://www.securityweek.com/ghost-accounts-abuse-github-api-in-mass-recon-campa
 https://www.securityweek.com/gigawiper-combines-multiple-malware-for-system-level-sabotage/
 https://www.securityweek.com/gitguardian-raises-50-million-for-secrets-and-non-human-identity-security/
 https://www.securityweek.com/github-boosting-security-in-response-to-npm-supply-chain-attacks/
+https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/
 https://www.securityweek.com/github-issues-abused-in-copilot-attack-leading-to-repository-takeover/
 https://www.securityweek.com/gitlab-patches-critical-code-injection-vulnerability/
 https://www.securityweek.com/gitlab-vulnerability-exploited-one-day-after-disclosure/
@@ -2190,6 +2209,7 @@ https://www.securityweek.com/googles-ai-agent-uncovers-13-year-old-chrome-flaw-a
 https://www.securityweek.com/googles-surge-in-chrome-vulnerability-discoveries-likely-driven-by-ai/
 https://www.securityweek.com/government-finance-orgs-targeted-in-weeks-long-netscaler-zero-day-attacks/
 https://www.securityweek.com/government-scientific-entities-hit-via-daemon-tools-supply-chain-attack/
+https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/
 https://www.securityweek.com/grafana-confirms-breach-after-hackers-claim-they-stole-data/
 https://www.securityweek.com/grafana-says-codebase-and-other-data-stolen-via-tanstack-supply-chain-attack/
 https://www.securityweek.com/grocery-giant-ahold-delhaize-estimates-financial-toll-of-october-cyberattack/
@@ -2301,6 +2321,7 @@ https://www.securityweek.com/in-other-news-trump-mobile-data-breach-fifa-world-c
 https://www.securityweek.com/in-other-news-unauthorized-mythos-access-plankey-cisa-nomination-ends-new-display-security-device/
 https://www.securityweek.com/in-other-news-x-fined-e120-million-array-flaw-exploited-new-iranian-backdoor/
 https://www.securityweek.com/in-other-news-zombie-card-attack-t-mobile-cut-cable-to-stop-hackers-github-denies-ai-caused-bug/
+https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
 https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/
 https://www.securityweek.com/industry-reactions-to-new-trump-ai-cybersecurity-executive-order-feedback-friday/
 https://www.securityweek.com/industry-reactions-to-openai-models-hacking-hugging-face-feedback-friday/
@@ -2337,6 +2358,7 @@ https://www.securityweek.com/jaguar-land-rover-says-shutdown-will-continue-until
 https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/
 https://www.securityweek.com/japan-issues-ot-security-guidance-for-semiconductor-factories/
 https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/
+https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
 https://www.securityweek.com/judge-says-pentagons-measures-against-anthropic-were-illegal-and-baseless/
 https://www.securityweek.com/juniper-networks-patches-critical-junos-space-vulnerabilities/
 https://www.securityweek.com/juniper-networks-patches-dozens-of-junos-os-vulnerabilities/
@@ -2772,6 +2794,7 @@ https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/
 https://www.securityweek.com/uber-data-breach-impacts-150000-people/
 https://www.securityweek.com/uber-fined-nearly-1-billion-by-dutch-regulators-over-automated-suspensions-of-driver-accounts/
 https://www.securityweek.com/uefi-vulnerability-in-major-motherboards-enables-early-boot-attacks/
+https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/
 https://www.securityweek.com/uk-government-rolls-out-agentic-ai-defense-plan-alongside-industry-pledge/
 https://www.securityweek.com/uk-legal-aid-agency-hack-scope-widens-after-forensic-review/
 https://www.securityweek.com/uk-moves-to-block-high-risk-tech-suppliers-from-critical-infrastructure/

@@ -1337,11 +1337,13 @@ https://thehackernews.com/2026/11/xen-hypervisor-flaws-let-one-malicious.html
 https://thehackernews.com/2026/11/your-soc-sees-alert-but-does-it-know.html
 https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
 https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
 https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
 https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
 https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
 https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html
 https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
 https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
 https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
@@ -1349,8 +1351,13 @@ https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
 https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
 https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
 https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
 https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
 https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
+https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
 https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
 https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
 https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
@@ -1679,8 +1686,10 @@ https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.
 https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html
 https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html
 https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
+https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
 https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html
 https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
 https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
 https://www.securityweek.com/1-2-million-affected-by-university-of-hawaii-cancer-center-data-breach/
 https://www.securityweek.com/1-2-million-impacted-by-westjet-data-breach/
@@ -1848,6 +1857,7 @@ https://www.securityweek.com/brevo-supply-chain-attack-injects-malware-into-1000
 https://www.securityweek.com/bricksforge-wordpress-plugin-vulnerability-exploited-in-the-wild/
 https://www.securityweek.com/brightspeed-investigating-cyberattack/
 https://www.securityweek.com/brinks-home-discloses-data-breach-as-hackers-leak-files/
+https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/
 https://www.securityweek.com/bulletproof-host-virtualine-loses-its-domain-to-fbi-seizure/
 https://www.securityweek.com/bwh-hotels-says-hackers-had-access-to-reservation-data-for-6-months/
 https://www.securityweek.com/by-design-flaw-in-mcp-could-enable-widespread-ai-supply-chain-attacks/
@@ -1909,6 +1919,7 @@ https://www.securityweek.com/chrome-firefox-updates-patch-over-100-vulnerabiliti
 https://www.securityweek.com/chrome-update-patches-exploited-xml-zero-day-eighth-this-year/
 https://www.securityweek.com/chrome-zero-day-exploitation-linked-to-hacking-team-spyware/
 https://www.securityweek.com/cikabika-bot-rat-uses-discord-for-cc/
+https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
 https://www.securityweek.com/cisa-adds-exploited-xwiki-vmware-flaws-to-kev-catalog/
 https://www.securityweek.com/cisa-adds-ios-flaws-from-coruna-exploit-kit-to-kev/
 https://www.securityweek.com/cisa-analyzes-malware-from-ivanti-epmm-intrusions/
@@ -1999,6 +2010,7 @@ https://www.securityweek.com/critical-one-click-vulnerability-in-atlassians-rovo
 https://www.securityweek.com/critical-oracle-identity-manager-flaw-possibly-exploited-as-zero-day/
 https://www.securityweek.com/critical-orkes-conductor-vulnerability-exploited-in-attacks/
 https://www.securityweek.com/critical-paperclip-flaw-allowed-admin-access-code-execution/
+https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/
 https://www.securityweek.com/critical-quest-kace-vulnerability-potentially-exploited-in-attacks/
 https://www.securityweek.com/critical-react-native-vulnerability-exploited-in-the-wild/
 https://www.securityweek.com/critical-ruby-on-rails-vulnerability-in-attackers-crosshairs/
@@ -2062,6 +2074,7 @@ https://www.securityweek.com/discord-says-70000-users-had-ids-exposed-in-recent-
 https://www.securityweek.com/discord-says-user-information-stolen-in-third-party-data-breach/
 https://www.securityweek.com/dknife-implant-used-by-chinese-threat-actor-for-adversary-in-the-middle-attacks/
 https://www.securityweek.com/doj-antitrust-review-clears-googles-32-billion-acquisition-of-wiz/
+https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/
 https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
 https://www.securityweek.com/doxx-net-raises-38-million-to-prevent-ai-agent-on-the-internet-misadventures/
 https://www.securityweek.com/dozens-of-major-data-breaches-linked-to-single-threat-actor/
@@ -2440,6 +2453,7 @@ https://www.securityweek.com/microsoft-silently-mitigated-exploited-lnk-vulnerab
 https://www.securityweek.com/microsoft-to-enable-windows-baseline-security-with-new-runtime-integrity-safeguards/
 https://www.securityweek.com/microsoft-tries-to-calm-legal-threat-fears-after-zero-day-disclosure-backlash/
 https://www.securityweek.com/microsoft-warns-of-exchange-server-zero-day-exploited-in-the-wild/
+https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
 https://www.securityweek.com/militant-groups-are-experimenting-with-ai-and-the-risks-are-expected-to-grow/
 https://www.securityweek.com/millions-impacted-across-several-us-healthcare-data-breaches/
 https://www.securityweek.com/millions-impacted-by-conduent-data-breach/
@@ -2450,6 +2464,7 @@ https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-
 https://www.securityweek.com/mitre-attck-v20-catalogs-ai-abuse-mfa-bypass-water-utility-attacks/
 https://www.securityweek.com/mitre-launches-new-security-framework-for-embedded-systems/
 https://www.securityweek.com/mitre-releases-2025-list-of-top-25-most-dangerous-software-vulnerabilities/
+https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/
 https://www.securityweek.com/mobile-attack-surface-expands-as-enterprises-lose-control/
 https://www.securityweek.com/mokn-raises-15-million-for-phish-back-platform/
 https://www.securityweek.com/mokn-raises-3-million-for-phish-back-solution/
@@ -2531,6 +2546,7 @@ https://www.securityweek.com/openai-agents-coordinated-via-makeshift-message-boa
 https://www.securityweek.com/openai-agents-exploited-linux-kernel-flaw-on-companys-own-systems/
 https://www.securityweek.com/openai-agents-probed-websites-for-vulnerabilities-while-fetching-public-data/
 https://www.securityweek.com/openai-agents-silenced-security-team-alerts-removed-misalignment-monitor/
+https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/
 https://www.securityweek.com/openai-fires-3-safety-researchers-in-dispute-over-ai-risks/
 https://www.securityweek.com/openai-fixes-chatgpt-agent-flaw-that-could-let-attackers-forge-an-ai-insider/
 https://www.securityweek.com/openai-hit-by-tanstack-supply-chain-attack/
@@ -2825,6 +2841,7 @@ https://www.securityweek.com/us-federal-agencys-cisco-firewall-infected-with-fir
 https://www.securityweek.com/us-healthcare-diagnostic-firm-says-140000-affected-by-data-breach/
 https://www.securityweek.com/us-military-reaches-deals-with-7-tech-companies-to-use-their-ai-on-classified-systems/
 https://www.securityweek.com/us-organizations-warned-of-chinese-malware-used-for-long-term-persistence/
+https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
 https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/
 https://www.securityweek.com/veeam-to-acquire-data-security-firm-securiti-ai-for-1-7-billion/
 https://www.securityweek.com/vendor-key-leak-puts-data-of-238000-denver-health-plan-members-at-risk/

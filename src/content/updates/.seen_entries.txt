@@ -1351,13 +1351,20 @@ https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
 https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
 https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
 https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
 https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
 https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
 https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
 https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
 https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
 https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
 https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
 https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
@@ -1771,6 +1778,7 @@ https://www.securityweek.com/agentic-ai-security-wrong-context-wrong-decisions-a
 https://www.securityweek.com/agentic-ai-used-to-conduct-ransomware-attack-via-langflow/
 https://www.securityweek.com/ai-agent-firewall-startup-air-security-emerges-from-stealth-with-50-million/
 https://www.securityweek.com/ai-agents-aimed-sql-injection-at-us-and-canadian-government-sites/
+https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
 https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
 https://www.securityweek.com/ai-built-exploit-and-sign-in-flaw-opened-path-to-internal-openai-code/
 https://www.securityweek.com/ai-coding-tools-tricked-into-hacking-developer-machine-via-decades-old-technique/
@@ -1852,11 +1860,13 @@ https://www.securityweek.com/atlassian-patches-critical-apache-tika-flaw/
 https://www.securityweek.com/atlassian-patches-critical-vulnerability-affecting-8-products/
 https://www.securityweek.com/atlassian-splunk-patch-critical-vulnerabilities/
 https://www.securityweek.com/attackers-exploit-third-velocloud-orchestrator-zero-day-in-four-months/
+https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
 https://www.securityweek.com/automotive-it-firm-hyundai-autoever-discloses-data-breach/
 https://www.securityweek.com/autonomous-ai-agents-provide-new-class-of-supply-chain-attack/
 https://www.securityweek.com/autonomous-ai-hacks-raise-thorny-questions-of-legal-accountability/
 https://www.securityweek.com/autonomous-offensive-security-firm-xbow-raises-120m-at-1b-valuation/
 https://www.securityweek.com/autonomous-offensive-security-firm-xbow-raises-35-million/
+https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/
 https://www.securityweek.com/beacon-security-raises-13-million-for-security-data-platform/
 https://www.securityweek.com/beelzebub-raises-3-4-million-for-hacker-trapping-platform/
 https://www.securityweek.com/beer-giant-asahi-says-data-stolen-in-ransomware-attack/
@@ -2203,6 +2213,7 @@ https://www.securityweek.com/ghost-accounts-abuse-github-api-in-mass-recon-campa
 https://www.securityweek.com/gigawiper-combines-multiple-malware-for-system-level-sabotage/
 https://www.securityweek.com/gitguardian-raises-50-million-for-secrets-and-non-human-identity-security/
 https://www.securityweek.com/github-boosting-security-in-response-to-npm-supply-chain-attacks/
+https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
 https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/
 https://www.securityweek.com/github-issues-abused-in-copilot-attack-leading-to-repository-takeover/
 https://www.securityweek.com/gitlab-patches-critical-code-injection-vulnerability/
@@ -2300,6 +2311,7 @@ https://www.securityweek.com/hundreds-of-malicious-packages-force-rubygems-to-su
 https://www.securityweek.com/huskeys-emerges-from-stealth-with-8-million-in-funding/
 https://www.securityweek.com/hyperbunker-raises-seed-funding-to-launch-next-generation-anti-ransomware-device/
 https://www.securityweek.com/ibm-aspera-faspex-signalwire-freeswitch-vulnerabilities-exploited-in-attacks/
+https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
 https://www.securityweek.com/ics-patch-tuesday-fixes-announced-by-siemens-schneider-rockwell-abb-phoenix-contact/
 https://www.securityweek.com/ics-patch-tuesday-new-security-advisories-from-siemens-schneider-cisa/
 https://www.securityweek.com/ics-patch-tuesday-schneider-electric-siemens-fix-critical-flaws/
@@ -2324,6 +2336,7 @@ https://www.securityweek.com/in-other-news-canadian-hacker-jailed-open-source-ze
 https://www.securityweek.com/in-other-news-chatgpt-data-leak-android-rootkit-water-facility-hit-by-ransomware/
 https://www.securityweek.com/in-other-news-clop-leak-site-takeover-docker-botnet-hunts-ai-keys-water-utility-exposure/
 https://www.securityweek.com/in-other-news-crowdstrike-vulnerabilities-cisa-layoffs-mango-data-breach/
+https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
 https://www.securityweek.com/in-other-news-deepwatch-layoffs-macos-vulnerability-amazon-ai-bug-bounty/
 https://www.securityweek.com/in-other-news-dhs-database-hacked-adobe-boosts-patch-cadence-canada-disrupts-ransomware-ops/
 https://www.securityweek.com/in-other-news-e1-2b-gdpr-fines-net-ntlmv1-rainbow-tables-rockwell-security-notice/
@@ -2364,6 +2377,7 @@ https://www.securityweek.com/infostealer-malware-delivered-in-emeditor-supply-ch
 https://www.securityweek.com/infotainment-ev-charger-exploits-earn-hackers-1m-at-pwn2own-automotive-2026/
 https://www.securityweek.com/insight-partners-confirms-data-breach-result-of-ransomware-attack/
 https://www.securityweek.com/instagram-fixes-password-reset-vulnerability-amid-user-data-leak/
+https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/
 https://www.securityweek.com/internet-infrastructure-tld-arpa-abused-in-phishing-attacks/
 https://www.securityweek.com/interpol-says-260-suspects-in-online-romance-scams-have-been-arrested-in-africa/
 https://www.securityweek.com/ios-macos-27-2-patch-286-bugs-fix-for-exploited-flaw-backported-to-ios-18/
@@ -2472,6 +2486,7 @@ https://www.securityweek.com/microsoft-revokes-over-200-certificates-to-disrupt-
 https://www.securityweek.com/microsoft-rolls-out-22-fresh-security-patches/
 https://www.securityweek.com/microsoft-rules-out-cyberattack-in-outage-warns-of-phishing-campaign/
 https://www.securityweek.com/microsoft-sharepoint-flaw-cve-2026-65660-now-exploited-in-attacks/
+https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/
 https://www.securityweek.com/microsoft-silently-mitigated-exploited-lnk-vulnerability/
 https://www.securityweek.com/microsoft-to-enable-windows-baseline-security-with-new-runtime-integrity-safeguards/
 https://www.securityweek.com/microsoft-tries-to-calm-legal-threat-fears-after-zero-day-disclosure-backlash/
@@ -2614,6 +2629,7 @@ https://www.securityweek.com/over-73000-watchguard-firebox-devices-impacted-by-r
 https://www.securityweek.com/owasp-incubator-project-helps-developers-find-and-fix-vulnerable-dependencies-in-seconds/
 https://www.securityweek.com/ozempic-maker-novo-nordisk-says-hackers-breached-it-systems/
 https://www.securityweek.com/packagegate-flaws-open-javascript-ecosystem-to-supply-chain-attacks/
+https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
 https://www.securityweek.com/palo-alto-networks-google-cloud-strike-multibillion-dollar-ai-and-cloud-security-deal/
 https://www.securityweek.com/palo-alto-networks-patches-13-vulnerabilities/
 https://www.securityweek.com/palo-alto-networks-sonicwall-patch-high-severity-vulnerabilities/
@@ -2922,6 +2938,7 @@ https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trus
 https://www.securityweek.com/xpander-raises-7-5-million-for-ai-management-and-governance/
 https://www.securityweek.com/xworm-rat-evolves-into-surveillance-platform/
 https://www.securityweek.com/year-old-wordpress-plugin-flaws-exploited-to-hack-websites/
+https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
 https://www.securityweek.com/zafran-security-raises-60-million-in-series-c-funding/
 https://www.securityweek.com/zammad-zero-days-exploited-in-ai-powered-divd-hack/
 https://www.securityweek.com/zdi-drops-13-unpatched-ivanti-endpoint-manager-vulnerabilities/

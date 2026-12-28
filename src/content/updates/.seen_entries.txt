@@ -1350,6 +1350,7 @@ https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
 https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
 https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
 https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
 https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
 https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
 https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
@@ -1357,7 +1358,9 @@ https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
 https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html
 https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
 https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
 https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
+https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
 https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html
 https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
 https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
@@ -1373,6 +1376,7 @@ https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
 https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
 https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
 https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
 https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
@@ -1382,9 +1386,12 @@ https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
 https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
 https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
 https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
 https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
 https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
 https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
+https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
 https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
 https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
 https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
@@ -1395,6 +1402,7 @@ https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
 https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html
 https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
 https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
 https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
 https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
 https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
@@ -1419,6 +1427,8 @@ https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
 https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
 https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
 https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
 https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
 https://www.schneier.com/blog/archives/2025/08/baggage-tag-scam.html
 https://www.schneier.com/blog/archives/2025/08/the-uk-may-be-dropping-its-backdoor-mandate.html
@@ -1750,6 +1760,7 @@ https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-docum
 https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
 https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
 https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
+https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
 https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html
 https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
 https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
@@ -1931,6 +1942,7 @@ https://www.securityweek.com/beyondtrust-vulnerability-exploited-in-ransomware-a
 https://www.securityweek.com/beyondtrust-vulnerability-targeted-by-hackers-within-24-hours-of-poc-release/
 https://www.securityweek.com/bind-updates-patch-high-severity-vulnerabilities-2/
 https://www.securityweek.com/bitwarden-npm-package-hit-in-supply-chain-attack/
+https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/
 https://www.securityweek.com/blogspot-hosted-payloads-delivered-in-veildrop-attacks/
 https://www.securityweek.com/bluehammer-vulnerability-exploited-in-ransomware-attacks/
 https://www.securityweek.com/bluemoon-exploit-kit-chains-recent-chrome-windows-zero-days/
@@ -1949,6 +1961,7 @@ https://www.securityweek.com/california-gov-gavin-newsom-signs-bill-creating-ai-
 https://www.securityweek.com/california-sues-23andme-alleging-it-failed-to-protect-user-data-in-2023-breach/
 https://www.securityweek.com/can-we-trust-ai-no-but-eventually-we-must/
 https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/
+https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
 https://www.securityweek.com/canadian-tire-data-breach-impacts-38-million-accounts/
 https://www.securityweek.com/canonical-websites-disrupted-in-second-ddos-attack-this-year/
 https://www.securityweek.com/cape-raises-100-million-for-protection-against-cellular-security-threats/
@@ -2180,6 +2193,7 @@ https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-alr
 https://www.securityweek.com/drupal-patches-highly-critical-vulnerability-exposing-websites-to-hacking/
 https://www.securityweek.com/drupal-vulnerability-in-hacker-crosshairs-shortly-after-disclosure/
 https://www.securityweek.com/dutch-carrier-odido-discloses-data-breach-impacting-6-million/
+https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/
 https://www.securityweek.com/easily-exploitable-pack2theroot-linux-vulnerability-leads-to-root-access/
 https://www.securityweek.com/easydns-data-breach-impacts-customer-information/
 https://www.securityweek.com/eclypsium-raises-25-million-for-device-supply-chain-security/
@@ -2570,6 +2584,7 @@ https://www.securityweek.com/millions-impacted-by-conduent-data-breach/
 https://www.securityweek.com/mind-secures-72-million-for-ai-powered-dlp/
 https://www.securityweek.com/mindgard-raises-30-million-to-protect-ai-systems/
 https://www.securityweek.com/mirai-botnet-operators-join-php2shell-attacks-as-aslr-bypass-exploits-emerge/
+https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
 https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/
 https://www.securityweek.com/mitre-attck-v20-catalogs-ai-abuse-mfa-bypass-water-utility-attacks/
 https://www.securityweek.com/mitre-launches-new-security-framework-for-embedded-systems/
@@ -2713,6 +2728,7 @@ https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-rep
 https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/
 https://www.securityweek.com/palo-alto-networks-to-patch-zero-day-exploited-to-hack-firewalls/
 https://www.securityweek.com/papercut-exploitation-escalates-to-active-intrusions/
+https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/
 https://www.securityweek.com/papercut-releases-emergency-patch-for-exploited-zero-day/
 https://www.securityweek.com/passkeys-are-better-than-passwords-but-they-are-not-enough/
 https://www.securityweek.com/patch-bypassed-for-supermicro-vulnerability-allowing-bmc-hack/
@@ -2937,6 +2953,7 @@ https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/
 https://www.securityweek.com/uk-government-rolls-out-agentic-ai-defense-plan-alongside-industry-pledge/
 https://www.securityweek.com/uk-legal-aid-agency-hack-scope-widens-after-forensic-review/
 https://www.securityweek.com/uk-moves-to-block-high-risk-tech-suppliers-from-critical-infrastructure/
+https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
 https://www.securityweek.com/uk-train-operator-lner-warns-customers-of-data-breach/
 https://www.securityweek.com/ukrainian-conti-ransomware-developer-sentenced-to-4-years-in-us-prison/
 https://www.securityweek.com/ukrainian-extradited-to-us-faces-charges-in-jabber-zeus-cybercrime-case/
